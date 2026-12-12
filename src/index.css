@@ -1,0 +1,106 @@
+
+/* =========================
+   IMPORTAÇÃO DAS FONTES
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Nunito:wght@400;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Michroma&display=swap');
+
+
+/* =========================
+   VARIÁVEIS E CORES
+========================= */
+
+:root {
+  --creme: #fff8eb;
+  --azul-pastel: #9eb9eb;
+  --azul: #a8c5f0;
+  --amarelo: #f8d66d;
+  --verde: #66bd3a;
+  --preto: #292929;
+
+  --fundo: #fff8eb;
+  --texto: #292929;
+  --borda: #292929;
+  --superficie: #fff8eb;
+}
+
+
+/* =========================
+   TEMA ALTERNATIVO
+========================= */
+
+:root[data-tema="escuro"] {
+  --fundo: #a8c5f0;
+  --texto: #000000;
+  --borda: #000000;
+  --superficie: #ffffff;
+}
+
+
+/* =========================
+   RESET CSS
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* =========================
+   ESTILOS GLOBAIS
+========================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--fundo);
+  color: var(--texto);
+  font-family: 'Nunito', sans-serif;
+  transition: background-color 0.3s, color 0.6s;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1, h2, h3 {
+  font-family: 'Michroma', sans-serif;
+  font-weight: 400;
+}
+
+img {
+  max-width: 100%;
+}
+
+::selection {
+  background-color: var(--amarelo);
+}
+
+
+/* =========================
+   BARRA DE ROLAGEM
+========================= */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--fundo);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--amarelo);
+  border: 2px solid var(--fundo);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--azul);
+}
